@@ -1,0 +1,68 @@
+{
+  "release": "mst_eps3_run0",
+  "rows": 16000,
+  "build_seconds": 17.6,
+  "epsilon": 3.0,
+  "delta": 1e-09,
+  "run": 0,
+  "utility": {
+    "auc": 0.8405,
+    "accuracy": 0.8118
+  },
+  "membership_attack": {
+    "auc": 0.4955,
+    "auc_ci95": [
+      0.4794,
+      0.511
+    ],
+    "exact_copy_members": 0.2075,
+    "exact_copy_nonmembers": 0.216
+  },
+  "attribute_inference": {
+    "accuracy_members": 0.766,
+    "accuracy_nonmembers": 0.7595,
+    "advantage_pp": 0.65
+  },
+  "analyst_queries": {
+    "mean_abs_error_pp": 9.99,
+    "max_abs_error_pp": 37.72,
+    "rates": {
+      "education=Bachelors": {
+        "real": 0.4131,
+        "release": 0.234
+      },
+      "education=HS-grad": {
+        "real": 0.1545,
+        "release": 0.2406
+      },
+      "education=No HS diploma": {
+        "real": 0.0507,
+        "release": 0.2421
+      },
+      "education=Postgraduate": {
+        "real": 0.6211,
+        "release": 0.244
+      },
+      "education=Some college or associate": {
+        "real": 0.2115,
+        "release": 0.2365
+      },
+      "marital_status=Married": {
+        "real": 0.4329,
+        "release": 0.4335
+      },
+      "marital_status=Not married": {
+        "real": 0.0643,
+        "release": 0.0675
+      },
+      "sex=Female": {
+        "real": 0.1076,
+        "release": 0.131
+      },
+      "sex=Male": {
+        "real": 0.3039,
+        "release": 0.2908
+      }
+    }
+  }
+}
